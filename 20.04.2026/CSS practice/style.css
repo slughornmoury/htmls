@@ -1,0 +1,10 @@
+h3{
+color: chartreuse;
+background-color: black;
+text-align: center;
+}
+pre{
+    color: rgb(244, 36, 147);
+    background-color: rgb(10, 103, 103);
+    text-align: left;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5501/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDIA</title>
+</head>
+<body>
+    <iframe src="./MEDIA_files/saved_resource.html"></iframe>
+    <iframe src="./MEDIA_files/saved_resource(1).html" weight="915" height="400"></iframe>
+    <iframe src="./MEDIA_files/texts.html" weight="500" height="400"></iframe>
+    <!-- website embed -->
+    <br>
+    <img src="./MEDIA_files/bird.jpg" height="400" alt="Seagul"> <!--Image--><br>
+    <img src="./MEDIA_files/bird 1.jpg" height="400" alt="Sky and bird"><br>
+    <img src="./MEDIA_files/birdhouse (1).jpg" height="400" alt="BIRD HOUSE">
+    <img src="./MEDIA_files/birdhouse (2).jpg" height="400" alt="STREET LAMP WITH BIRD">
+    <img src="./MEDIA_files/pexels-optical-chemist-340351297-36360387.jpg" height="400" alt="Pigeon">
+    <br>
+    <br>
+    <br>
+    <br>
+    <img src="http://127.0.0.1:5501/index.html" alt="Unicorn"> 
+
+    <br>
+    <!-- How to add image -->
+    <br>
+    <br>
+    <br>
+
+    <video src="/Assets/youtube.mp4" height="400" controls="" muted="" autoplay="" loop="">Motivation</video>
+    <video src="/Assets/bird video.mp4" height="400" controls="" controlslist="nodownload">Bird</video>
+    <video src="/Assets/bird video 1.mp4" height="400" controls="">Bird</video>
+
+    <video src="https://youtu.be/G8M8WJ10ITU?si=kMC-fAsySqw2jJiT" controls=""></video> 
+
+    <!-- video link does not work -->
+
+    <audio src="/Assets/energysound-stomp-drum-percussion-513744.mp3" controls="" controlslist="nodownload"></audio>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
